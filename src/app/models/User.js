@@ -2,7 +2,6 @@ import Sequelize, { Model } from 'sequelize';
 
 class User extends Model {
   static init(sequelize) {
-    // biome-ignore lint/complexity/noThisInStatic: Sequelize precisa inicializar o modelo User via super.
     super.init(
       {
         name: Sequelize.STRING,
@@ -16,6 +15,7 @@ class User extends Model {
         underscored: true,
       },
     );
+    return this;
   }
 }
 export default User;

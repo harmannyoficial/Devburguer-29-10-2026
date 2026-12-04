@@ -13,8 +13,18 @@ usar  e rodar no terminal o comando
 
 1-docker ps -a
 2-docker start postgres-burger ou docker start dev-burger-api
-3-pnpm dev ou node --watch src/server.js
+usuario admin senha admin para os banco do docker 
+3- docker run --name dev-burguer-api-mongo -p 27017:27017 -d mongo      nao passar///// mongodb
+4-pnpm dev ou node --watch src/server.js
 
+
+migration adicionar " C "  no .cjs 
+pnpm sequelize migration:create --name remove-category-column-from-product
+pnpm sequelize migration:create --name add-column-category-id-to-product
+atualizar migration
+pnpm sequelize db:migrate
+desçazer migration
+pnpm sequelize db:migrate:undo
 
 */
 
